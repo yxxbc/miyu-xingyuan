@@ -2,5 +2,8 @@
 # 数据来自 BWIKI（wiki.biligame.com/ap），游玩资料版权归游戏与 Wiki 贡献者所有。
 
 [package]
+version = "0.1.0"
+author = "yxxbc"
+upstream = "https://github.com/yxxbc/miyu-xingyuan"
 name = { en = "Blue Star: Promilia", zh = "蓝色星原：旅谣", ja = "ブルースター：プロミリア" }
 summary = { en = "Look up Promilia heroes, kibos, spirits, gear, items and lore on BWIKI, plus gacha record analysis and a pull simulator.", zh = "查蓝色星原的角色/奇波/灵子/装备/物品图鉴与世界观资料，分析抽卡记录，模拟抽卡", ja = "プロミリアの図鑑・設定資料の検索、ガチャ記録の分析とシミュレーション" }
